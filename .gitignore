@@ -1,0 +1,10 @@
+.aws/
+.cassandra/
+.config/
+.bash_logout
+.bash_profile
+.bashrc
+.gitconfig
+.lesshst
+.zprofile
+.zshrc
